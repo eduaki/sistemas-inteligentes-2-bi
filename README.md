@@ -1,4 +1,4 @@
-# Sistema de Predição de Inadimplência - Banco AgoraVai
+# Sistema de Predição de Inadimplência
 
 Este projeto foi desenvolvido como parte da avaliação de **Sistemas Inteligentes Avançados**. O objetivo é prever a probabilidade de inadimplência de clientes de cartão de crédito utilizando o dataset `default_of_credit_card_clients`.
 
@@ -13,8 +13,8 @@ Este projeto foi desenvolvido como parte da avaliação de **Sistemas Inteligent
 
 - `default_of_credit_card_clients.csv`: Base de dados original.
 - `main.py`: Script principal contendo o pipeline de treinamento e seleção do melhor modelo.
-- `test_new_data.py`: Exemplo de uso do módulo de inferência com dados 100% novos.
-- `best_model.pkl`: Arquivo do modelo treinado (gerado após execução do `main.py`).
+- `teste_novo_cliente.py`: Exemplo de uso do módulo de inferência com dados 100% novos.
+- `melhor_model.pkl`: Arquivo do modelo treinado (gerado após execução do `main.py`).
 
 ## 🛠️ Pré-requisitos
 
@@ -37,13 +37,13 @@ O script irá:
 1. Carregar os dados.
 2. Treinar os modelos configurados.
 3. Exibir o Relatório de Classificação e o ROC AUC Score.
-4. Salvar o melhor modelo em `best_model.pkl`.
+4. Salvar o melhor modelo em `melhor_model.pkl`.
 
 ### 2. Inferência com Dados Novos
 Para testar a inferência com um cliente fictício, execute:
 
 ```bash
-python test_new_data.py
+python teste_novo_cliente.py
 ```
 
 ## 📊 Detalhes Técnicos
